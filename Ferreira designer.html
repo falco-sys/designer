@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Ferreira's Designers</title>
+<link rel="stylesheet" href="style.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #00f, #000);
+    height: 100vh;
+    overflow: hidden;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: cyan;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.4s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Centro */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+}
+
+/* Texto brilhando */
+h1 {
+    font-size: 60px;
+    text-shadow: 0 0 20px cyan, 0 0 40px blue;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px cyan; }
+    to { text-shadow: 0 0 40px cyan, 0 0 80px blue; }
+}
+
+/* Botão WhatsApp */
+.whatsapp {
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 18px;
+    transition: 0.3s;
+    box-shadow: 0 0 20px #25D366;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #25D366;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">Serviços</a>
+    <a href="#">Portfólio</a>
+    <a href="#">Contato</a>
+    <a href="#">Posso ajudar?</a>
+</nav>
+
+<div class="container">
+    <h1>Ferreira's Designers</h1>
+    <p>Criação de Sites Profissionais</p>
+    <a class="whatsapp" href="https://wa.me/55S21982996048" target="_blank">
+        Fale comigo no WhatsApp
+    </a>
+</div>
+
+</body>
+</html>
+
